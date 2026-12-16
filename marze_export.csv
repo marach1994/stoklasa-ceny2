@@ -44,9 +44,9 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 120234/194197;Spínací krouek na pletení;108.8;171.0;62.2;36.37;35
 166728/194197;Spínací krouek na pletení;217.6;239.3;21.7;9.07;10
 81529/194197;Spínací krouek na pletení;21.76;52.5;30.74;58.55;60
-119012/211590;Plastové jehly délka 90 mm tupé;60.6;95.1;34.5;36.28;35
-139608/211590;Plastové jehly délka 90 mm tupé;303.0;334.0;31.0;9.28;10
-99314/211590;Plastové jehly délka 90 mm tupé;6.06;14.6;8.54;58.49;60
+119012/211590;Plastové jehly délka 90 mm tupé;86.4;135.8;49.4;36.38;35
+139608/211590;Plastové jehly délka 90 mm tupé;432.0;475.5;43.5;9.15;10
+99314/211590;Plastové jehly délka 90 mm tupé;8.64;20.8;12.16;58.46;60
 4556/106771;"Háèek na háèkování vel. 6; 7; 8; 9 a 10 Pony";26.02;41.0;14.98;36.54;35
 4556/141672;"Háèek na háèkování vel. 6; 7; 8; 9 a 10 Pony";23.41;41.0;17.59;42.9;45
 4556/141673;"Háèek na háèkování vel. 6; 7; 8; 9 a 10 Pony";23.41;41.0;17.59;42.9;45
@@ -192,9 +192,9 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 121709/249805;"Oboustrannı háèek na háèkování vel. 1;2;3;4;5;6;7;8";56.94;62.6;5.66;9.04;10
 121709/263382;"Oboustrannı háèek na háèkování vel. 1;2;3;4;5;6;7;8";60.48;66.5;6.02;9.05;10
 3076/31343;Spona trojzubec šíøe 20 mm;29.04;32.0;2.96;9.25;10
-3076/84513;Spona trojzubec šíøe 20 mm;9.8;18.4;8.6;46.74;45
-45075/84513;Spona trojzubec šíøe 20 mm;196.0;215.4;19.4;9.01;10
-94777/84513;Spona trojzubec šíøe 20 mm;58.8;71.9;13.1;18.22;20
+3076/84513;Spona trojzubec šíøe 20 mm;14.1;29.8;15.7;52.68;55
+45075/84513;Spona trojzubec šíøe 20 mm;282.0;311.0;29.0;9.32;10
+94777/84513;Spona trojzubec šíøe 20 mm;84.6;116.5;31.9;27.38;25
 91424/31344;Spona trojzubec šíøe 25 mm;21.6;52.2;30.6;58.62;60
 91425/31344;Spona trojzubec šíøe 25 mm;432.0;0.0;-432.0;0;0
 94778/31344;Spona trojzubec šíøe 25 mm;129.6;203.6;74.0;36.35;35
@@ -3093,24 +3093,24 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 102504/213239;Sada zapínání na kabelku 20x40 mm;474.3;589.5;115.2;19.54;20
 102504/217251;Sada zapínání na kabelku 20x40 mm;474.3;589.5;115.2;19.54;20
 102504/254810;Sada zapínání na kabelku 20x40 mm;474.3;589.5;115.2;19.54;20
-104908/213792;Ucha na tašky - polotovar;51.66;97.0;45.34;46.74;45
+104908/213792;Ucha na tašky - polotovar;48.62;91.3;42.68;46.75;45
 104908/213793;Ucha na tašky - polotovar;51.66;97.0;45.34;46.74;45
 104908/213794;Ucha na tašky - polotovar;42.02;88.7;46.68;52.63;55
 104908/213795;Ucha na tašky - polotovar;37.14;69.7;32.56;46.71;45
-104908/213796;Ucha na tašky - polotovar;51.66;97.0;45.34;46.74;45
-104908/227972;Ucha na tašky - polotovar;51.66;97.0;45.34;46.74;45
+104908/213796;Ucha na tašky - polotovar;48.62;91.3;42.68;46.75;45
+104908/227972;Ucha na tašky - polotovar;48.62;91.3;42.68;46.75;45
 104908/227973;Ucha na tašky - polotovar;44.64;107.8;63.16;58.59;60
-104909/213792;Ucha na tašky - polotovar;258.3;315.7;57.4;18.18;20
-104909/213793;Ucha na tašky - polotovar;258.3;315.7;57.4;18.18;20
+104909/213792;Ucha na tašky - polotovar;243.1;297.1;54.0;18.18;20
+104909/213793;Ucha na tašky - polotovar;243.1;297.1;54.0;18.18;20
 104909/213794;Ucha na tašky - polotovar;370.0;0.0;-370.0;0;0
 104909/213795;Ucha na tašky - polotovar;185.7;227.0;41.3;18.19;20
-104909/213796;Ucha na tašky - polotovar;258.3;315.7;57.4;18.18;20
-104909/227972;Ucha na tašky - polotovar;258.3;315.7;57.4;18.18;20
+104909/213796;Ucha na tašky - polotovar;243.1;297.1;54.0;18.18;20
+104909/227972;Ucha na tašky - polotovar;243.1;297.1;54.0;18.18;20
 104909/227973;Ucha na tašky - polotovar;219.4;268.3;48.9;18.23;20
-104910/213792;Ucha na tašky - polotovar;774.9;852.3;77.4;9.08;10
+104910/213792;Ucha na tašky - polotovar;729.3;802.2;72.9;9.09;10
 104910/213793;Ucha na tašky - polotovar;774.9;852.3;77.4;9.08;10
 104910/213795;Ucha na tašky - polotovar;557.1;612.7;55.6;9.07;10
-104910/213796;Ucha na tašky - polotovar;774.9;852.3;77.4;9.08;10
+104910/213796;Ucha na tašky - polotovar;729.3;802.2;72.9;9.09;10
 104910/227972;Ucha na tašky - polotovar;720.3;0.0;-720.3;0;0
 104910/227973;Ucha na tašky - polotovar;720.3;792.1;71.8;9.06;10
 105033/213863;Koenkovı popruh / ucho na kabelku s karabinami šíøe 1,5 cm;65.56;103.0;37.44;36.35;35
@@ -3881,13 +3881,13 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 140854/257224;Kovová brzda na šòùru O8 mm;360.0;396.3;36.3;9.16;10
 140869/257270;Reflexní páska šíøe 15 mm na tkaninì;30.0;52.0;22.0;42.31;40
 140869/257271;Reflexní páska šíøe 15 mm na tkaninì;16.95;40.9;23.95;58.56;60
-140869/291640;Reflexní páska šíøe 15 mm na tkaninì;17.15;41.4;24.25;58.57;60
+140869/291640;Reflexní páska šíøe 15 mm na tkaninì;16.2;39.1;22.9;58.57;60
 140870/257270;Reflexní páska šíøe 15 mm na tkaninì;300.0;0.0;-300.0;0;0
 140870/257271;Reflexní páska šíøe 15 mm na tkaninì;159.0;249.9;90.9;36.37;35
-140870/291640;Reflexní páska šíøe 15 mm na tkaninì;171.5;269.8;98.3;36.43;35
+140870/291640;Reflexní páska šíøe 15 mm na tkaninì;162.0;254.7;92.7;36.4;35
 140871/257270;Reflexní páska šíøe 15 mm na tkaninì;400.0;0.0;-400.0;0;0
 140871/257271;Reflexní páska šíøe 15 mm na tkaninì;318.0;349.7;31.7;9.06;10
-140871/291640;Reflexní páska šíøe 15 mm na tkaninì;343.0;377.5;34.5;9.14;10
+140871/291640;Reflexní páska šíøe 15 mm na tkaninì;324.0;357.0;33.0;9.24;10
 118683/117542;Reflexní páska šíøe 30 mm na tkaninì;787.0;865.2;78.2;9.04;10
 118684/117542;Reflexní páska šíøe 30 mm na tkaninì;1000.0;0.0;-1000.0;0;0
 119057/117544;Reflexní páska šíøe 30 mm na tkaninì;1102.0;1212.4;110.4;9.11;10
@@ -4223,7 +4223,7 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 69283/244458;Designové zapínání s knoflíkem;46.6;57.0;10.4;18.25;20
 69284/174081;Designové zapínání s knoflíkem;466.0;513.0;47.0;9.16;10
 69284/174082;Designové zapínání s knoflíkem;466.0;513.0;47.0;9.16;10
-69284/174084;Designové zapínání s knoflíkem;505.0;555.4;50.4;9.07;10
+69284/174084;Designové zapínání s knoflíkem;466.0;513.0;47.0;9.16;10
 69284/174085;Designové zapínání s knoflíkem;699.0;768.4;69.4;9.03;10
 69284/189617;Designové zapínání s knoflíkem;466.0;513.0;47.0;9.16;10
 69284/213019;Designové zapínání s knoflíkem;466.0;513.0;47.0;9.16;10
@@ -6337,10 +6337,10 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 95230/255313;Šòùra / pøíze s duší O5 mm;414.0;455.0;41.0;9.01;10
 95230/274183;Šòùra / pøíze s duší O5 mm;414.0;455.0;41.0;9.01;10
 95230/281098;Šòùra / pøíze s duší O5 mm;414.0;455.0;41.0;9.01;10
-103387/109095;Polyesterová paspulka / kédr šíøe 10 mm;1.89;3.0;1.11;37.0;35
-103387/109097;Polyesterová paspulka / kédr šíøe 10 mm;1.89;3.0;1.11;37.0;35
+103387/109095;Polyesterová paspulka / kédr šíøe 10 mm;1.76;2.8;1.04;37.14;35
+103387/109097;Polyesterová paspulka / kédr šíøe 10 mm;1.76;2.8;1.04;37.14;35
 109861/109095;Polyesterová paspulka / kédr šíøe 10 mm;189.0;208.1;19.1;9.18;10
-109861/109097;Polyesterová paspulka / kédr šíøe 10 mm;189.0;208.1;19.1;9.18;10
+109861/109097;Polyesterová paspulka / kédr šíøe 10 mm;176.0;193.6;17.6;9.09;10
 85685/177431;Saténová paspulka / kédr šíøe 10 mm;93.6;114.5;20.9;18.25;20
 85685/177437;Saténová paspulka / kédr šíøe 10 mm;93.6;114.5;20.9;18.25;20
 85685/177439;Saténová paspulka / kédr šíøe 10 mm;0.0;0.0;0.0;0;0
@@ -8774,18 +8774,18 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 129438/152747;Posunovaè na popruhy šíøe 20 mm;351.0;384.8;33.8;8.78;10
 129438/192553;Posunovaè na popruhy šíøe 20 mm;351.0;384.8;33.8;8.78;10
 129438/203593;Posunovaè na popruhy šíøe 20 mm;351.0;384.8;33.8;8.78;10
-129438/243894;Posunovaè na popruhy šíøe 20 mm;237.0;261.4;24.4;9.33;10
+129438/243894;Posunovaè na popruhy šíøe 20 mm;351.0;384.8;33.8;8.78;10
 129438/250596;Posunovaè na popruhy šíøe 20 mm;300.0;0.0;-300.0;0;0
 55049/152747;Posunovaè na popruhy šíøe 20 mm;11.7;28.2;16.5;58.51;60
 55049/192553;Posunovaè na popruhy šíøe 20 mm;11.7;28.2;16.5;58.51;60
 55049/203593;Posunovaè na popruhy šíøe 20 mm;11.7;28.2;16.5;58.51;60
 55049/206638;Posunovaè na popruhy šíøe 20 mm;20.0;0.0;-20.0;0;0
-55049/243894;Posunovaè na popruhy šíøe 20 mm;7.9;19.1;11.2;58.64;60
+55049/243894;Posunovaè na popruhy šíøe 20 mm;11.7;28.2;16.5;58.51;60
 55049/250596;Posunovaè na popruhy šíøe 20 mm;20.0;0.0;-20.0;0;0
 55254/152747;Posunovaè na popruhy šíøe 20 mm;117.0;182.7;65.7;35.96;35
 55254/192553;Posunovaè na popruhy šíøe 20 mm;117.0;182.7;65.7;35.96;35
 55254/203593;Posunovaè na popruhy šíøe 20 mm;117.0;182.7;65.7;35.96;35
-55254/243894;Posunovaè na popruhy šíøe 20 mm;79.0;124.6;45.6;36.6;35
+55254/243894;Posunovaè na popruhy šíøe 20 mm;117.0;182.7;65.7;35.96;35
 55254/250596;Posunovaè na popruhy šíøe 20 mm;200.0;0.0;-200.0;0;0
 146660/152748;Posunovaè na popruhy šíøe 25 mm;252.0;279.5;27.5;9.84;10
 146660/163611;Posunovaè na popruhy šíøe 25 mm;267.0;294.0;27.0;9.18;10
@@ -9192,13 +9192,13 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 152158/199767;Plavkové zapínání šíøe 14 mm kovové;234.6;258.1;23.5;9.1;10
 152158/276931;Plavkové zapínání šíøe 14 mm kovové;234.6;258.1;23.5;9.1;10
 152158/276962;Plavkové zapínání šíøe 14 mm kovové;234.6;258.1;23.5;9.1;10
-87524/199767;Plavkové zapínání šíøe 14 mm kovové;12.58;23.6;11.02;46.69;45
+87524/199767;Plavkové zapínání šíøe 14 mm kovové;11.74;22.1;10.36;46.88;45
 87524/243900;Plavkové zapínání šíøe 14 mm kovové;22.99;38.9;15.91;40.9;40
 87524/276931;Plavkové zapínání šíøe 14 mm kovové;10.34;19.4;9.06;46.7;45
 87524/276962;Plavkové zapínání šíøe 14 mm kovové;9.32;17.5;8.18;46.74;45
-87525/199767;Plavkové zapínání šíøe 14 mm kovové;62.9;76.8;13.9;18.1;20
-87525/276931;Plavkové zapínání šíøe 14 mm kovové;62.9;76.8;13.9;18.1;20
-87525/276962;Plavkové zapínání šíøe 14 mm kovové;62.9;76.8;13.9;18.1;20
+87525/199767;Plavkové zapínání šíøe 14 mm kovové;58.7;71.8;13.1;18.25;20
+87525/276931;Plavkové zapínání šíøe 14 mm kovové;58.7;71.8;13.1;18.25;20
+87525/276962;Plavkové zapínání šíøe 14 mm kovové;58.7;71.8;13.1;18.25;20
 126090/199748;Plavkové zapínání šíøe 20 mm kovové;267.3;294.0;26.7;9.08;10
 87517/199748;Plavkové zapínání šíøe 20 mm kovové;17.82;33.4;15.58;46.65;45
 87517/243923;Plavkové zapínání šíøe 20 mm kovové;23.96;54.0;30.04;55.63;55
@@ -10584,19 +10584,19 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 140643/253280;Kovová karabina otoèná, prùvlek 25 mm;228.72;251.6;22.88;9.09;10
 135807/250791;Kovová karabina otoèná srdce, prùvlek 15 mm;10.42;25.2;14.78;58.65;60
 135807/250794;Kovová karabina otoèná srdce, prùvlek 15 mm;11.29;27.3;16.01;58.64;60
-135807/250795;Kovová karabina otoèná srdce, prùvlek 15 mm;13.28;32.1;18.82;58.63;60
-135807/253282;Kovová karabina otoèná srdce, prùvlek 15 mm;13.28;32.1;18.82;58.63;60
-135807/295527;Kovová karabina otoèná srdce, prùvlek 15 mm;13.28;32.1;18.82;58.63;60
+135807/250795;Kovová karabina otoèná srdce, prùvlek 15 mm;12.5;30.2;17.7;58.61;60
+135807/253282;Kovová karabina otoèná srdce, prùvlek 15 mm;12.5;30.2;17.7;58.61;60
+135807/295527;Kovová karabina otoèná srdce, prùvlek 15 mm;12.5;30.2;17.7;58.61;60
 135808/250791;Kovová karabina otoèná srdce, prùvlek 15 mm;95.5;150.0;54.5;36.33;35
 135808/250794;Kovová karabina otoèná srdce, prùvlek 15 mm;112.9;177.4;64.5;36.36;35
-135808/250795;Kovová karabina otoèná srdce, prùvlek 15 mm;132.8;208.7;75.9;36.37;35
-135808/253282;Kovová karabina otoèná srdce, prùvlek 15 mm;132.8;208.7;75.9;36.37;35
-135808/295527;Kovová karabina otoèná srdce, prùvlek 15 mm;132.8;208.7;75.9;36.37;35
+135808/250795;Kovová karabina otoèná srdce, prùvlek 15 mm;125.0;196.5;71.5;36.39;35
+135808/253282;Kovová karabina otoèná srdce, prùvlek 15 mm;125.0;196.5;71.5;36.39;35
+135808/295527;Kovová karabina otoèná srdce, prùvlek 15 mm;125.0;196.5;71.5;36.39;35
 135809/250791;Kovová karabina otoèná srdce, prùvlek 15 mm;521.0;572.9;51.9;9.06;10
 135809/250794;Kovová karabina otoèná srdce, prùvlek 15 mm;564.5;620.7;56.2;9.05;10
-135809/250795;Kovová karabina otoèná srdce, prùvlek 15 mm;664.0;730.8;66.8;9.14;10
-135809/253282;Kovová karabina otoèná srdce, prùvlek 15 mm;664.0;730.8;66.8;9.14;10
-135809/295527;Kovová karabina otoèná srdce, prùvlek 15 mm;664.0;730.8;66.8;9.14;10
+135809/250795;Kovová karabina otoèná srdce, prùvlek 15 mm;625.0;687.9;62.9;9.14;10
+135809/253282;Kovová karabina otoèná srdce, prùvlek 15 mm;625.0;687.9;62.9;9.14;10
+135809/295527;Kovová karabina otoèná srdce, prùvlek 15 mm;625.0;687.9;62.9;9.14;10
 135995/251082;Polokrouek šroubovací na kabelku šíøe 28 mm;8.58;16.1;7.52;46.71;45
 135995/256717;Polokrouek šroubovací na kabelku šíøe 28 mm;8.47;14.3;5.83;40.77;40
 135996/251082;Polokrouek šroubovací na kabelku šíøe 28 mm;85.8;104.8;19.0;18.13;20
@@ -16310,21 +16310,21 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 95465/240288;Spirálovı zip No 3 délka 16 cm autolock;123.0;134.9;11.9;8.82;10
 95465/264203;Spirálovı zip No 3 délka 16 cm autolock;100.0;0.0;-100.0;0;0
 95465/264207;Spirálovı zip No 3 délka 16 cm autolock;123.0;134.9;11.9;8.82;10
-70266/176098;Kovovı zip No 5 délka 60 cm;35.5;45.0;9.5;21.11;20
-95394/176098;Kovovı zip No 5 délka 60 cm;239.6;292.8;53.2;18.17;20
-95395/176098;Kovovı zip No 5 délka 60 cm;599.0;658.9;59.9;9.09;10
-70269/176079;Kovovı zip No 5 délka 75 cm;42.0;73.0;31.0;42.47;40
-95414/176079;Kovovı zip No 5 délka 75 cm;345.6;475.2;129.6;27.27;25
-95420/176079;Kovovı zip No 5 délka 75 cm;864.0;950.5;86.5;9.1;10
+70266/176098;Kovovı zip No 5 délka 60 cm;35.5;42.4;6.9;16.27;15
+95394/176098;Kovovı zip No 5 délka 60 cm;225.5;275.6;50.1;18.18;20
+95395/176098;Kovovı zip No 5 délka 60 cm;563.75;620.1;56.35;9.09;10
+70269/176079;Kovovı zip No 5 délka 75 cm;42.0;68.7;26.7;38.86;40
+95414/176079;Kovovı zip No 5 délka 75 cm;365.9;447.2;81.3;18.18;20
+95420/176079;Kovovı zip No 5 délka 75 cm;914.75;1006.1;91.35;9.08;10
 70270/176111;Kovovı zip No 5 délka 80 cm;44.5;91.0;46.5;51.1;50
-70270/185770;Kovovı zip No 5 délka 80 cm;44.5;77.3;32.8;42.43;40
+70270/185770;Kovovı zip No 5 délka 80 cm;44.5;72.8;28.3;38.87;40
 95421/176111;Kovovı zip No 5 délka 80 cm;376.9;592.3;215.4;36.37;35
 95421/185770;Kovovı zip No 5 délka 80 cm;366.1;503.5;137.4;27.29;25
 95422/176111;Kovovı zip No 5 délka 80 cm;942.25;1036.7;94.45;9.11;10
 95422/185770;Kovovı zip No 5 délka 80 cm;848.0;932.9;84.9;9.1;10
-70271/176107;Kovovı zip No 5 délka 85 cm;47.0;81.7;34.7;42.47;40
-95426/176107;Kovovı zip No 5 délka 85 cm;966.75;1063.6;96.85;9.11;10
-95427/176107;Kovovı zip No 5 délka 85 cm;386.7;531.8;145.1;27.28;25
+70271/176107;Kovovı zip No 5 délka 85 cm;47.0;76.9;29.9;38.88;40
+95426/176107;Kovovı zip No 5 délka 85 cm;910.0;1001.0;91.0;9.09;10
+95427/176107;Kovovı zip No 5 délka 85 cm;364.0;500.5;136.5;27.27;25
 76843/186723;Kovovı zip No 5 délka 16 cm (jeansovı);12.0;14.3;2.3;16.08;15
 76843/186724;Kovovı zip No 5 délka 16 cm (jeansovı);12.0;14.3;2.3;16.08;15
 95391/186723;Kovovı zip No 5 délka 16 cm (jeansovı);190.5;209.6;19.1;9.11;10
@@ -18621,9 +18621,9 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 98437/163341;Kovovı zip No 4 délka 16 cm kalhotovı;190.5;209.6;19.1;9.11;10
 98437/163525;Kovovı zip No 4 délka 16 cm kalhotovı;190.5;209.6;19.1;9.11;10
 98437/196845;Kovovı zip No 4 délka 16 cm kalhotovı;190.5;209.6;19.1;9.11;10
-70268/176112;Kovovı zip No 5 délka 70 cm;40.0;69.5;29.5;42.45;40
-95407/176112;Kovovı zip No 5 délka 70 cm;370.3;452.5;82.2;18.17;20
-95408/176112;Kovovı zip No 5 délka 70 cm;925.75;1018.2;92.45;9.08;10
+70268/176112;Kovovı zip No 5 délka 70 cm;40.0;65.4;25.4;38.84;40
+95407/176112;Kovovı zip No 5 délka 70 cm;348.5;425.9;77.4;18.17;20
+95408/176112;Kovovı zip No 5 délka 70 cm;871.25;958.3;87.05;9.08;10
 121670/231692;Kostìnı zip No 5 délka 50 cm oboustrannı;11.5;23.5;12.0;51.06;50
 121671/231692;Kostìnı zip No 5 délka 50 cm oboustrannı;97.4;153.1;55.7;36.38;35
 121672/231692;Kostìnı zip No 5 délka 50 cm oboustrannı;243.5;268.0;24.5;9.14;10
@@ -21619,14 +21619,14 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 141018/257426;Vánoèní dárková krabièka sob, Mikuláš;338.75;372.7;33.95;9.11;10
 141018/257427;Vánoèní dárková krabièka sob, Mikuláš;338.75;372.7;33.95;9.11;10
 156909/257427;Vánoèní dárková krabièka sob, Mikuláš;677.5;745.4;67.9;9.11;10
-141014/257421;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;61.0;95.8;34.8;36.33;35
+141014/257421;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;57.2;89.9;32.7;36.37;35
 141014/257422;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;64.8;101.9;37.1;36.41;35
-141014/257423;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;61.0;95.8;34.8;36.33;35
+141014/257423;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;57.2;89.9;32.7;36.37;35
 141014/257424;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;60.5;66.6;6.1;9.16;10
-141015/257421;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;305.0;335.2;30.2;9.01;10
+141015/257421;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;286.0;314.6;28.6;9.09;10
 141015/257422;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;305.0;335.2;30.2;9.01;10
-141015/257423;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;305.0;335.2;30.2;9.01;10
-141015/257424;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;305.0;335.2;30.2;9.01;10
+141015/257423;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;286.0;314.6;28.6;9.09;10
+141015/257424;Vánoèní dárková krabièka pyramida - sob, Mikuláš, snìhulák, skøítek;286.0;314.6;28.6;9.09;10
 141019/257473;Vánoèní dárková krabièka sob, Mikuláš, snìhulák, perníèek, kostelík;43.32;104.7;61.38;58.62;60
 141019/257474;Vánoèní dárková krabièka sob, Mikuláš, snìhulák, perníèek, kostelík;43.32;104.7;61.38;58.62;60
 141019/257475;Vánoèní dárková krabièka sob, Mikuláš, snìhulák, perníèek, kostelík;46.68;112.7;66.02;58.58;60
@@ -22471,13 +22471,13 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 148680/267495;Vánoèní døevìnı kolíèek snìhulák, sob;65.84;72.4;6.56;9.06;10
 148681/267494;Vánoèní døevìnı kolíèek snìhulák, sob;197.52;217.2;19.68;9.06;10
 148681/267495;Vánoèní døevìnı kolíèek snìhulák, sob;197.52;217.2;19.68;9.06;10
-148776/267809;Srdce na drátku;6.7;11.3;4.6;40.71;40
+148776/267809;Srdce na drátku;5.8;9.9;4.1;41.41;40
 148776/267810;Srdce na drátku;6.7;11.3;4.6;40.71;40
 148776/267811;Srdce na drátku;6.8;12.7;5.9;46.46;45
-148777/267809;Srdce na drátku;20.1;22.1;2.0;9.05;10
+148777/267809;Srdce na drátku;17.4;19.2;1.8;9.38;10
 148777/267810;Srdce na drátku;20.1;22.1;2.0;9.05;10
 148777/267811;Srdce na drátku;20.4;24.7;4.3;17.41;15
-148778/267809;Srdce na drátku;67.0;73.8;6.8;9.21;10
+148778/267809;Srdce na drátku;58.0;64.1;6.1;9.52;10
 148778/267810;Srdce na drátku;67.0;73.8;6.8;9.21;10
 148778/267811;Srdce na drátku;68.0;73.8;5.8;7.86;10
 148780/267746;Srdce na drátku;7.3;26.6;19.3;72.56;75
@@ -23519,7 +23519,7 @@ Kód produktu;Název;Nákupní cena;Prodejní cena;Mare Kè;Mare %;Multishop
 166677/295544;Papír balicí vánoèní 0,7x2m;539.1;653.0;113.9;17.44;15
 166677/295545;Papír balicí vánoèní 0,7x2m;539.1;653.0;113.9;17.44;15
 90482/173652;Šòùra kroucená s lurexem O2,5 mm;74.0;98.4;24.4;24.8;25
-96562/173652;Šòùra kroucená s lurexem O2,5 mm;269.0;365.4;96.4;26.38;25
+96562/173652;Šòùra kroucená s lurexem O2,5 mm;313.0;389.6;76.6;19.66;20
 140775/257087;Spínací špendlíky délka 45 mm sypané;92.5;187.5;95.0;50.67;50
 140775/268372;Spínací špendlíky délka 45 mm sypané;0.0;0.0;0.0;0;0
 140776/257087;Spínací špendlíky délka 45 mm sypané;310.0;520.3;210.3;40.42;40
@@ -23740,16 +23740,16 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 145399/263132;Kovová karabina otoèná, prùvlek 25 mm;355.8;391.3;35.5;9.07;10
 145399/263492;Kovová karabina otoèná, prùvlek 25 mm;355.8;391.3;35.5;9.07;10
 109744/217765;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";13.55;32.7;19.15;58.56;60
-109744/217766;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";13.55;32.7;19.15;58.56;60
-109744/217767;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";13.55;32.7;19.15;58.56;60
+109744/217766;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";12.71;30.7;17.99;58.6;60
+109744/217767;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";12.71;30.7;17.99;58.6;60
 109744/217768;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";14.4;34.8;20.4;58.62;60
 109745/217765;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";67.75;106.5;38.75;36.38;35
-109745/217766;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";67.75;106.5;38.75;36.38;35
-109745/217767;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";67.75;106.5;38.75;36.38;35
+109745/217766;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";63.55;99.8;36.25;36.32;35
+109745/217767;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";63.55;99.8;36.25;36.32;35
 109745/217768;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";72.0;113.1;41.1;36.34;35
 109746/217765;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";271.0;298.1;27.1;9.09;10
-109746/217766;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";271.0;298.1;27.1;9.09;10
-109746/217767;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";271.0;298.1;27.1;9.09;10
+109746/217766;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";254.2;279.5;25.3;9.05;10
+109746/217767;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";254.2;279.5;25.3;9.05;10
 109746/217768;"Háèek na háèkování se silikonovou rukojetí vel. 3; 3,5; 4; 5; 5,5";288.0;316.8;28.8;9.09;10
 78107/188648;Sada háèkù na háèkování v pouzdøe;150.94;258.8;107.86;41.68;40
 99541/188648;Sada háèkù na háèkování v pouzdøe;452.82;562.8;109.98;19.54;20
@@ -27146,7 +27146,7 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 19778/133344;Bavlnìná krajka palièkovaná šíøe 15 mm;141.21;194.1;52.89;27.25;25
 19778/150862;Bavlnìná krajka palièkovaná šíøe 15 mm;131.76;181.0;49.24;27.2;25
 19778/160604;Bavlnìná krajka palièkovaná šíøe 15 mm;116.37;142.4;26.03;18.28;20
-19778/170198;Bavlnìná krajka palièkovaná šíøe 15 mm;141.21;194.1;52.89;27.25;25
+19778/170198;Bavlnìná krajka palièkovaná šíøe 15 mm;116.37;142.4;26.03;18.28;20
 19778/198312;Bavlnìná krajka palièkovaná šíøe 15 mm;116.37;142.4;26.03;18.28;20
 19778/204365;Bavlnìná krajka palièkovaná šíøe 15 mm;139.86;219.9;80.04;36.4;35
 19778/273551;Bavlnìná krajka palièkovaná šíøe 15 mm;216.0;0.0;-216.0;0;0
@@ -27155,7 +27155,7 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 95498/133344;Bavlnìná krajka palièkovaná šíøe 15 mm;423.63;465.6;41.97;9.01;10
 95498/150862;Bavlnìná krajka palièkovaná šíøe 15 mm;395.28;435.2;39.92;9.17;10
 95498/160604;Bavlnìná krajka palièkovaná šíøe 15 mm;349.11;384.2;35.09;9.13;10
-95498/170198;Bavlnìná krajka palièkovaná šíøe 15 mm;395.28;435.2;39.92;9.17;10
+95498/170198;Bavlnìná krajka palièkovaná šíøe 15 mm;349.11;384.2;35.09;9.13;10
 95498/198312;Bavlnìná krajka palièkovaná šíøe 15 mm;349.11;384.2;35.09;9.13;10
 95498/204365;Bavlnìná krajka palièkovaná šíøe 15 mm;419.58;461.6;42.02;9.1;10
 95498/273551;Bavlnìná krajka palièkovaná šíøe 15 mm;405.0;0.0;-405.0;0;0
@@ -35403,11 +35403,11 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 96997/179056;Naehlovaèka písmena;559.0;614.7;55.7;9.06;10
 96997/179057;Naehlovaèka písmena;559.0;614.7;55.7;9.06;10
 96997/179058;Naehlovaèka písmena;559.0;614.7;55.7;9.06;10
-105322/180306;Naehlovaèka / záplata riflová míè;251.7;276.6;24.9;9.0;10
-105322/180309;Naehlovaèka / záplata riflová míè;251.7;276.6;24.9;9.0;10
-73170/180306;Naehlovaèka / záplata riflová míè;83.9;131.8;47.9;36.34;35
-73170/180309;Naehlovaèka / záplata riflová míè;83.9;131.8;47.9;36.34;35
-77967/180306;Naehlovaèka / záplata riflová míè;16.78;40.5;23.72;58.57;60
+105322/180306;Naehlovaèka / záplata riflová míè;237.6;261.4;23.8;9.1;10
+105322/180309;Naehlovaèka / záplata riflová míè;237.6;261.4;23.8;9.1;10
+73170/180306;Naehlovaèka / záplata riflová míè;79.2;124.5;45.3;36.39;35
+73170/180309;Naehlovaèka / záplata riflová míè;79.2;124.5;45.3;36.39;35
+77967/180306;Naehlovaèka / záplata riflová míè;15.84;38.2;22.36;58.53;60
 77967/180309;Naehlovaèka / záplata riflová míè;18.64;0.0;-18.64;0;0
 105463/180493;Naehlovaèka kvìt;148.0;163.4;15.4;9.42;10
 105463/180495;Naehlovaèka kvìt;148.0;163.4;15.4;9.42;10
@@ -38261,8 +38261,8 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 115532/223549;Saténová stuha s puntíky šíøe 15 mm;45.9;72.2;26.3;36.43;35
 115532/223550;Saténová stuha s puntíky šíøe 15 mm;45.9;72.2;26.3;36.43;35
 115532/223552;Saténová stuha s puntíky šíøe 15 mm;45.9;72.2;26.3;36.43;35
-115532/240949;Saténová stuha s puntíky šíøe 15 mm;66.6;202.3;135.7;67.08;65
-115532/264699;Saténová stuha s puntíky šíøe 15 mm;51.08;192.2;141.12;73.42;75
+115532/240949;Saténová stuha s puntíky šíøe 15 mm;45.9;72.2;26.3;36.43;35
+115532/264699;Saténová stuha s puntíky šíøe 15 mm;45.9;72.2;26.3;36.43;35
 115532/266657;Saténová stuha s puntíky šíøe 15 mm;45.9;72.2;26.3;36.43;35
 115532/277222;Saténová stuha s puntíky šíøe 15 mm;95.4;202.3;106.9;52.84;55
 121353/223546;Saténová stuha s puntíky šíøe 15 mm;450.0;0.0;-450.0;0;0
@@ -38279,8 +38279,8 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 156510/223549;Saténová stuha s puntíky šíøe 15 mm;229.5;253.2;23.7;9.36;10
 156510/223550;Saténová stuha s puntíky šíøe 15 mm;229.5;253.2;23.7;9.36;10
 156510/223552;Saténová stuha s puntíky šíøe 15 mm;229.5;253.2;23.7;9.36;10
-156510/240949;Saténová stuha s puntíky šíøe 15 mm;333.0;707.9;374.9;52.96;55
-156510/264699;Saténová stuha s puntíky šíøe 15 mm;255.38;672.5;417.12;62.03;60
+156510/240949;Saténová stuha s puntíky šíøe 15 mm;229.5;253.2;23.7;9.36;10
+156510/264699;Saténová stuha s puntíky šíøe 15 mm;229.5;253.2;23.7;9.36;10
 156510/266657;Saténová stuha s puntíky šíøe 15 mm;229.5;253.2;23.7;9.36;10
 156510/277222;Saténová stuha s puntíky šíøe 15 mm;333.0;707.9;374.9;52.96;55
 116323/224609;Monofilová stuha šíøe 7 mm;152.0;801.0;649.0;81.02;80
@@ -40063,11 +40063,11 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 101877/214944;Pruná sametka šíøe 16 mm;12.71;21.8;9.09;41.7;40
 129437/168579;Pruná sametka šíøe 16 mm;285.98;0.0;-285.98;0;0
 129437/214944;Pruná sametka šíøe 16 mm;285.98;355.3;69.32;19.51;20
-106815/169755;Pruenka šíøe 19 mm;389.0;427.1;38.1;8.92;10
+106815/169755;Pruenka šíøe 19 mm;366.0;402.9;36.9;9.16;10
 106815/169756;Pruenka šíøe 19 mm;500.0;0.0;-500.0;0;0
-156180/169756;Pruenka šíøe 19 mm;83.64;131.4;47.76;36.35;35
-156181/169756;Pruenka šíøe 19 mm;334.54;367.3;32.76;8.92;10
-66099/169755;Pruenka šíøe 19 mm;97.25;152.8;55.55;36.35;35
+156180/169756;Pruenka šíøe 19 mm;78.69;123.6;44.91;36.33;35
+156181/169756;Pruenka šíøe 19 mm;314.76;346.5;31.74;9.16;10
+66099/169755;Pruenka šíøe 19 mm;91.5;143.7;52.2;36.33;35
 66099/169756;Pruenka šíøe 19 mm;181.5;199.7;18.2;9.11;10
 73028/169755;Pruenka šíøe 19 mm;35.0;0.0;-35.0;0;0
 73028/169756;Pruenka šíøe 19 mm;35.0;0.0;-35.0;0;0
@@ -41288,18 +41288,18 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 151846/273320;Oboustrannı popruh šíøe 50 mm;465.75;512.4;46.65;9.1;10
 151846/273321;Oboustrannı popruh šíøe 50 mm;465.75;512.4;46.65;9.1;10
 159311/273321;Oboustrannı popruh šíøe 50 mm;310.0;0.0;-310.0;0;0
-151838/273421;Popruh s vıšivkou šíøe 50 mm;40.65;49.7;9.05;18.21;20
-151838/273422;Popruh s vıšivkou šíøe 50 mm;40.65;49.7;9.05;18.21;20
-151838/273423;Popruh s vıšivkou šíøe 50 mm;40.65;49.7;9.05;18.21;20
-151838/273424;Popruh s vıšivkou šíøe 50 mm;40.65;49.7;9.05;18.21;20
+151838/273421;Popruh s vıšivkou šíøe 50 mm;38.26;46.8;8.54;18.25;20
+151838/273422;Popruh s vıšivkou šíøe 50 mm;38.26;46.8;8.54;18.25;20
+151838/273423;Popruh s vıšivkou šíøe 50 mm;38.26;46.8;8.54;18.25;20
+151838/273424;Popruh s vıšivkou šíøe 50 mm;38.26;46.8;8.54;18.25;20
 151839/273421;Popruh s vıšivkou šíøe 50 mm;406.5;447.2;40.7;9.1;10
-151839/273422;Popruh s vıšivkou šíøe 50 mm;406.5;447.2;40.7;9.1;10
-151839/273423;Popruh s vıšivkou šíøe 50 mm;406.5;447.2;40.7;9.1;10
-151839/273424;Popruh s vıšivkou šíøe 50 mm;406.5;447.2;40.7;9.1;10
+151839/273422;Popruh s vıšivkou šíøe 50 mm;382.6;420.8;38.2;9.08;10
+151839/273423;Popruh s vıšivkou šíøe 50 mm;382.6;420.8;38.2;9.08;10
+151839/273424;Popruh s vıšivkou šíøe 50 mm;382.6;420.8;38.2;9.08;10
 151840/273421;Popruh s vıšivkou šíøe 50 mm;1315.35;1446.7;131.35;9.08;10
-151840/273422;Popruh s vıšivkou šíøe 50 mm;1829.25;2012.5;183.25;9.11;10
+151840/273422;Popruh s vıšivkou šíøe 50 mm;1721.7;1893.8;172.1;9.09;10
 151840/273423;Popruh s vıšivkou šíøe 50 mm;2070.0;0.0;-2070.0;0;0
-151840/273424;Popruh s vıšivkou šíøe 50 mm;1829.25;2012.5;183.25;9.11;10
+151840/273424;Popruh s vıšivkou šíøe 50 mm;1721.7;1893.8;172.1;9.09;10
 151834/273341;Oboustrannı popruh šíøe 50 mm;13.79;15.2;1.41;9.28;10
 151834/273342;Oboustrannı popruh šíøe 50 mm;13.79;15.2;1.41;9.28;10
 151835/273341;Oboustrannı popruh šíøe 50 mm;137.9;151.7;13.8;9.1;10
@@ -41798,9 +41798,9 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 127352/172474;Støapec délka 50 mm;210.0;231.1;21.1;9.13;10
 67927/172473;Støapec délka 50 mm;19.7;47.6;27.9;58.61;60
 67927/172474;Støapec délka 50 mm;21.0;50.7;29.7;58.58;60
-87767/200006;Prımek šíøe 11 mm s bambulkami O5 mm;54.0;74.2;20.2;27.22;25
+87767/200006;Prımek šíøe 11 mm s bambulkami O5 mm;57.11;69.9;12.79;18.3;20
 87767/200009;Prımek šíøe 11 mm s bambulkami O5 mm;57.11;78.6;21.49;27.34;25
-94679/200006;Prımek šíøe 11 mm s bambulkami O5 mm;270.0;297.3;27.3;9.18;10
+94679/200006;Prımek šíøe 11 mm s bambulkami O5 mm;285.53;314.5;28.97;9.21;10
 94679/200009;Prımek šíøe 11 mm s bambulkami O5 mm;285.53;314.5;28.97;9.21;10
 100404/200515;Bavlnìné tøásnì šíøe 55 mm;355.68;391.2;35.52;9.08;10
 100404/200518;Bavlnìné tøásnì šíøe 55 mm;345.6;380.3;34.7;9.12;10
@@ -42322,13 +42322,13 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 145082/262999;Saténovı prımek / stuha šíøe 10 mm;304.88;524.1;219.22;41.83;40
 145082/263000;Saténovı prımek / stuha šíøe 10 mm;304.88;524.1;219.22;41.83;40
 145082/271986;Saténovı prımek / stuha šíøe 10 mm;304.88;524.1;219.22;41.83;40
-146017/263809;Hadovka - vlnovka šíøe 3,5 mm;36.4;57.3;20.9;36.47;35
+146017/263809;Hadovka - vlnovka šíøe 3,5 mm;52.08;82.0;29.92;36.49;35
 146017/263810;Hadovka - vlnovka šíøe 3,5 mm;41.72;65.7;23.98;36.5;35
-146017/263811;Hadovka - vlnovka šíøe 3,5 mm;36.4;57.3;20.9;36.47;35
+146017/263811;Hadovka - vlnovka šíøe 3,5 mm;52.08;82.0;29.92;36.49;35
 146017/263812;Hadovka - vlnovka šíøe 3,5 mm;41.72;65.7;23.98;36.5;35
-146018/263809;Hadovka - vlnovka šíøe 3,5 mm;182.0;201.6;19.6;9.72;10
+146018/263809;Hadovka - vlnovka šíøe 3,5 mm;260.4;286.3;25.9;9.05;10
 146018/263810;Hadovka - vlnovka šíøe 3,5 mm;235.2;257.5;22.3;8.66;10
-146018/263811;Hadovka - vlnovka šíøe 3,5 mm;182.0;201.6;19.6;9.72;10
+146018/263811;Hadovka - vlnovka šíøe 3,5 mm;260.4;286.3;25.9;9.05;10
 146018/263812;Hadovka - vlnovka šíøe 3,5 mm;235.2;257.5;22.3;8.66;10
 147167/266010;Všívací lemovka / lampas imitace beránka kulatı šíøe 3,5 cm;13.23;16.2;2.97;18.33;20
 147167/266011;Všívací lemovka / lampas imitace beránka kulatı šíøe 3,5 cm;14.82;20.4;5.58;27.35;25
@@ -44126,15 +44126,15 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 108356/192003;Silikonová podloka knoflík O9 cm;640.0;0.0;-640.0;0;0
 108356/264010;Silikonová podloka knoflík O9 cm;450.8;495.6;44.8;9.04;10
 108356/264011;Silikonová podloka knoflík O9 cm;450.8;495.6;44.8;9.04;10
-115641/166647;Pøívìsek ètyølístek 20x24 mm;425.0;467.1;42.1;9.01;10
+115641/166647;Pøívìsek ètyølístek 20x24 mm;510.0;560.2;50.2;8.96;10
 115641/166649;Pøívìsek ètyølístek 20x24 mm;535.0;588.1;53.1;9.03;10
 115641/239465;Pøívìsek ètyølístek 20x24 mm;389.0;428.3;39.3;9.18;10
 115641/239466;Pøívìsek ètyølístek 20x24 mm;425.0;467.1;42.1;9.01;10
-63980/166647;Pøívìsek ètyølístek 20x24 mm;7.78;14.6;6.82;46.71;45
+63980/166647;Pøívìsek ètyølístek 20x24 mm;10.2;21.5;11.3;52.56;55
 63980/166649;Pøívìsek ètyølístek 20x24 mm;8.8;21.3;12.5;58.69;60
 63980/239465;Pøívìsek ètyølístek 20x24 mm;10.2;21.5;11.3;52.56;55
 63980/239466;Pøívìsek ètyølístek 20x24 mm;8.5;16.0;7.5;46.88;45
-64340/166647;Pøívìsek ètyølístek 20x24 mm;42.5;51.9;9.4;18.11;20
+64340/166647;Pøívìsek ètyølístek 20x24 mm;51.0;70.1;19.1;27.25;25
 64340/166649;Pøívìsek ètyølístek 20x24 mm;44.0;69.2;25.2;36.42;35
 64340/239465;Pøívìsek ètyølístek 20x24 mm;38.9;47.6;8.7;18.28;20
 64340/239466;Pøívìsek ètyølístek 20x24 mm;49.5;77.9;28.4;36.46;35
@@ -46429,12 +46429,12 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 150650/252447;Dekoraèní polotovar øasy O17 mm;17.5;24.7;7.2;29.15;30
 137432/252446;Dekoraèní polotovar øasy O13 mm;88.9;105.3;16.4;15.57;15
 150652/252446;Dekoraèní polotovar øasy O13 mm;17.78;29.0;11.22;38.69;40
-137446/252454;Plastová kanava / møíka na kabelku / penìenku;21.62;52.2;30.58;58.58;60
-137446/257362;Plastová kanava / møíka na kabelku / penìenku;21.62;52.2;30.58;58.58;60
-149101/252454;Plastová kanava / møíka na kabelku / penìenku;432.4;475.5;43.1;9.06;10
-149101/257362;Plastová kanava / møíka na kabelku / penìenku;432.4;475.5;43.1;9.06;10
-151518/252454;Plastová kanava / møíka na kabelku / penìenku;108.1;169.8;61.7;36.34;35
-151518/257362;Plastová kanava / møíka na kabelku / penìenku;108.1;169.8;61.7;36.34;35
+137446/252454;Plastová kanava / møíka na kabelku / penìenku;20.26;48.9;28.64;58.57;60
+137446/257362;Plastová kanava / møíka na kabelku / penìenku;20.26;48.9;28.64;58.57;60
+149101/252454;Plastová kanava / møíka na kabelku / penìenku;405.2;445.8;40.6;9.11;10
+149101/257362;Plastová kanava / møíka na kabelku / penìenku;405.2;445.8;40.6;9.11;10
+151518/252454;Plastová kanava / møíka na kabelku / penìenku;101.3;159.2;57.9;36.37;35
+151518/257362;Plastová kanava / møíka na kabelku / penìenku;101.3;159.2;57.9;36.37;35
 137602/252830;Kovová koncovka na šòùru O5 mm / ozdoba;86.0;104.7;18.7;17.86;20
 137602/252831;Kovová koncovka na šòùru O5 mm / ozdoba;190.5;232.9;42.4;18.21;20
 137603/252830;Kovová koncovka na šòùru O5 mm / ozdoba;344.0;377.5;33.5;8.87;10
@@ -46741,11 +46741,11 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 142518/259251;Plastová kanava / møíka na kabelku;81.56;112.1;30.54;27.24;25
 142519/259251;Plastová kanava / møíka na kabelku;244.68;269.1;24.42;9.07;10
 142520/259291;Spojovací krouek dvojitı O4 mm;7.8;16.5;8.7;52.73;55
-142520/259292;Spojovací krouek dvojitı O4 mm;6.8;13.1;6.3;48.09;50
+142520/259292;Spojovací krouek dvojitı O4 mm;8.0;19.1;11.1;58.12;60
 142522/259291;Spojovací krouek dvojitı O4 mm;0.0;0.0;0.0;0;0
 142522/259292;Spojovací krouek dvojitı O4 mm;0.0;0.0;0.0;0;0
 142523/259291;Spojovací krouek dvojitı O4 mm;39.0;53.2;14.2;26.69;25
-142523/259292;Spojovací krouek dvojitı O4 mm;34.0;42.4;8.4;19.81;20
+142523/259292;Spojovací krouek dvojitı O4 mm;40.0;61.7;21.7;35.17;35
 142514/259289;Spojovací krouek dvojitı O8 mm;16.4;39.7;23.3;58.69;60
 142514/259290;Spojovací krouek dvojitı O8 mm;16.4;39.7;23.3;58.69;60
 142515/259289;Spojovací krouek dvojitı O8 mm;82.0;129.5;47.5;36.68;35
@@ -48706,15 +48706,15 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 154449/277056;Kovová ucha na tašky 8x11 cm;312.3;343.4;31.1;9.06;10
 154449/277057;Kovová ucha na tašky 8x11 cm;312.3;343.4;31.1;9.06;10
 154449/277058;Kovová ucha na tašky 8x11 cm;312.3;343.4;31.1;9.06;10
-154443/277059;Kovová ucha na tašky 7x11 cm;24.02;58.0;33.98;58.59;60
-154443/277060;Kovová ucha na tašky 7x11 cm;24.02;58.0;33.98;58.59;60
-154443/277061;Kovová ucha na tašky 7x11 cm;24.02;58.0;33.98;58.59;60
-154444/277059;Kovová ucha na tašky 7x11 cm;120.1;188.6;68.5;36.32;35
-154444/277060;Kovová ucha na tašky 7x11 cm;120.1;188.6;68.5;36.32;35
-154444/277061;Kovová ucha na tašky 7x11 cm;120.1;188.6;68.5;36.32;35
-154445/277059;Kovová ucha na tašky 7x11 cm;360.3;396.0;35.7;9.02;10
-154445/277060;Kovová ucha na tašky 7x11 cm;360.3;396.0;35.7;9.02;10
-154445/277061;Kovová ucha na tašky 7x11 cm;360.3;396.0;35.7;9.02;10
+154443/277059;Kovová ucha na tašky 7x11 cm;22.42;54.1;31.68;58.56;60
+154443/277060;Kovová ucha na tašky 7x11 cm;22.42;54.1;31.68;58.56;60
+154443/277061;Kovová ucha na tašky 7x11 cm;22.42;54.1;31.68;58.56;60
+154444/277059;Kovová ucha na tašky 7x11 cm;112.1;176.1;64.0;36.34;35
+154444/277060;Kovová ucha na tašky 7x11 cm;112.1;176.1;64.0;36.34;35
+154444/277061;Kovová ucha na tašky 7x11 cm;112.1;176.1;64.0;36.34;35
+154445/277059;Kovová ucha na tašky 7x11 cm;336.3;369.9;33.6;9.08;10
+154445/277060;Kovová ucha na tašky 7x11 cm;336.3;369.9;33.6;9.08;10
+154445/277061;Kovová ucha na tašky 7x11 cm;336.3;369.9;33.6;9.08;10
 154432/276930;"Krouek na klíèe z chirurgické oceli O25; 28; 32 mm plochı";25.4;61.4;36.0;58.63;60
 154432/278043;"Krouek na klíèe z chirurgické oceli O25; 28; 32 mm plochı";25.4;61.4;36.0;58.63;60
 154432/278044;"Krouek na klíèe z chirurgické oceli O25; 28; 32 mm plochı";25.4;61.4;36.0;58.63;60
@@ -50470,9 +50470,9 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 105947/273705;Andìlské vlasy k vırobì andílkù 15 g;457.4;503.1;45.7;9.08;10
 87383/216288;Andìlské vlasy k vırobì andílkù 15 g;32.02;60.1;28.08;46.72;45
 87383/273705;Andìlské vlasy k vırobì andílkù 15 g;32.02;60.1;28.08;46.72;45
-113183/221667;Oèi s pojistkou O14 mm;13.0;31.5;18.5;58.73;60
-113184/221667;Oèi s pojistkou O14 mm;65.0;102.3;37.3;36.46;35
-113185/221667;Oèi s pojistkou O14 mm;260.0;288.0;28.0;9.72;10
+113183/221667;Oèi s pojistkou O14 mm;19.2;46.3;27.1;58.53;60
+113184/221667;Oèi s pojistkou O14 mm;96.0;150.7;54.7;36.3;35
+113185/221667;Oèi s pojistkou O14 mm;384.0;423.5;39.5;9.33;10
 155057/277694;Naehlovací záplaty textilní 17x36 cm;16.09;38.9;22.81;58.64;60
 155057/277695;Naehlovací záplaty textilní 17x36 cm;16.09;38.9;22.81;58.64;60
 155058/277694;Naehlovací záplaty textilní 17x36 cm;160.9;252.9;92.0;36.38;35
@@ -50981,13 +50981,13 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 155896/279227;Naehlovaèka z eko kùe sob, medvídek, pejsek;18.0;22.0;4.0;18.18;20
 155897/279227;Naehlovaèka z eko kùe sob, medvídek, pejsek;54.0;59.2;5.2;8.78;10
 156141/279796;Naehlovaèka;54.5;66.6;12.1;18.17;20
-156141/279797;Naehlovaèka;43.6;53.2;9.6;18.05;20
-156141/279798;Naehlovaèka;43.6;53.2;9.6;18.05;20
-156141/279799;Naehlovaèka;43.6;53.2;9.6;18.05;20
+156141/279797;Naehlovaèka;38.1;46.6;8.5;18.24;20
+156141/279798;Naehlovaèka;38.1;46.6;8.5;18.24;20
+156141/279799;Naehlovaèka;38.1;46.6;8.5;18.24;20
 156142/279796;Naehlovaèka;218.0;239.6;21.6;9.02;10
-156142/279797;Naehlovaèka;174.4;191.7;17.3;9.02;10
-156142/279798;Naehlovaèka;174.4;191.7;17.3;9.02;10
-156142/279799;Naehlovaèka;174.4;191.7;17.3;9.02;10
+156142/279797;Naehlovaèka;152.4;168.0;15.6;9.29;10
+156142/279798;Naehlovaèka;152.4;168.0;15.6;9.29;10
+156142/279799;Naehlovaèka;152.4;168.0;15.6;9.29;10
 150709/271444;Francouzská krajka šíøe 55 mm;27.96;47.9;19.94;41.63;40
 150709/271445;Francouzská krajka šíøe 55 mm;39.0;0.0;-39.0;0;0
 150710/271444;Francouzská krajka šíøe 55 mm;559.2;670.8;111.6;16.64;15
@@ -52399,9 +52399,9 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 156146/279967;Sada zapínání na kabelku 20x45 mm;118.6;186.3;67.7;36.34;35
 156147/279763;Sada zapínání na kabelku 20x45 mm;355.8;391.3;35.5;9.07;10
 156147/279967;Sada zapínání na kabelku 20x45 mm;355.8;391.3;35.5;9.07;10
-143307/260452;Dutá nastavitelná jehla / vyšívací pero pro silnìjší pøíze;46.5;112.3;65.8;58.59;60
-143308/260452;Dutá nastavitelná jehla / vyšívací pero pro silnìjší pøíze;93.0;146.1;53.1;36.34;35
-143309/260452;Dutá nastavitelná jehla / vyšívací pero pro silnìjší pøíze;186.0;204.6;18.6;9.09;10
+143307/260452;Dutá nastavitelná jehla / vyšívací pero pro silnìjší pøíze;50.19;106.0;55.81;52.65;55
+143308/260452;Dutá nastavitelná jehla / vyšívací pero pro silnìjší pøíze;100.38;138.0;37.62;27.26;25
+143309/260452;Dutá nastavitelná jehla / vyšívací pero pro silnìjší pøíze;200.76;220.9;20.14;9.12;10
 120931/230656;Šle šíøe 4 cm délka 120 cm;126.32;0.0;-126.32;0;0
 120931/230658;Šle šíøe 4 cm délka 120 cm;126.32;0.0;-126.32;0;0
 120931/280516;Šle šíøe 4 cm délka 120 cm;126.32;168.4;42.08;24.99;25
@@ -52495,18 +52495,18 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 143853/271962;Koešinová bambule s poutkem O8 cm;304.92;335.4;30.48;9.09;10
 143853/271964;Koešinová bambule s poutkem O8 cm;304.92;335.4;30.48;9.09;10
 143853/271965;Koešinová bambule s poutkem O8 cm;304.92;335.4;30.48;9.09;10
-156296/280010;Odìvní semišová kùe elastická;106.29;129.9;23.61;18.18;20
-156296/280011;Odìvní semišová kùe elastická;106.29;129.9;23.61;18.18;20
-156296/280012;Odìvní semišová kùe elastická;106.29;129.9;23.61;18.18;20
-156296/280013;Odìvní semišová kùe elastická;106.29;129.9;23.61;18.18;20
-156296/288235;Odìvní semišová kùe elastická;106.29;129.9;23.61;18.18;20
-156296/288236;Odìvní semišová kùe elastická;106.29;129.9;23.61;18.18;20
-156297/280010;Odìvní semišová kùe elastická;531.45;584.6;53.15;9.09;10
-156297/280011;Odìvní semišová kùe elastická;531.45;584.6;53.15;9.09;10
-156297/280012;Odìvní semišová kùe elastická;531.45;584.6;53.15;9.09;10
-156297/280013;Odìvní semišová kùe elastická;531.45;584.6;53.15;9.09;10
-156297/288235;Odìvní semišová kùe elastická;531.45;584.6;53.15;9.09;10
-156297/288236;Odìvní semišová kùe elastická;531.45;584.6;53.15;9.09;10
+156296/280010;Odìvní semišová kùe elastická;99.64;121.8;22.16;18.19;20
+156296/280011;Odìvní semišová kùe elastická;99.64;121.8;22.16;18.19;20
+156296/280012;Odìvní semišová kùe elastická;99.64;121.8;22.16;18.19;20
+156296/280013;Odìvní semišová kùe elastická;99.64;121.8;22.16;18.19;20
+156296/288235;Odìvní semišová kùe elastická;99.64;121.8;22.16;18.19;20
+156296/288236;Odìvní semišová kùe elastická;99.64;121.8;22.16;18.19;20
+156297/280010;Odìvní semišová kùe elastická;498.2;548.1;49.9;9.1;10
+156297/280011;Odìvní semišová kùe elastická;498.2;548.1;49.9;9.1;10
+156297/280012;Odìvní semišová kùe elastická;498.2;548.1;49.9;9.1;10
+156297/280013;Odìvní semišová kùe elastická;498.2;548.1;49.9;9.1;10
+156297/288235;Odìvní semišová kùe elastická;498.2;548.1;49.9;9.1;10
+156297/288236;Odìvní semišová kùe elastická;498.2;548.1;49.9;9.1;10
 156621/280704;Úplet dekoraèní s lurexem;57.48;70.3;12.82;18.24;20
 156621/280705;Úplet dekoraèní s lurexem;54.1;66.1;12.0;18.15;20
 156621/280706;Úplet dekoraèní s lurexem;54.1;66.1;12.0;18.15;20
@@ -55610,10 +55610,10 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 156696/280896;Vánoèní organza s potiskem - vloèka, šíøe 36 cm;52.29;78.4;26.11;33.3;35
 156697/280895;Vánoèní organza s potiskem - vloèka, šíøe 36 cm;209.16;256.1;46.94;18.33;20
 156697/280896;Vánoèní organza s potiskem - vloèka, šíøe 36 cm;209.16;256.1;46.94;18.33;20
-156698/280892;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;47.03;64.7;17.67;27.31;25
-156698/280893;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;47.03;64.7;17.67;27.31;25
-156699/280892;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;188.1;206.9;18.8;9.09;10
-156699/280893;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;188.1;206.9;18.8;9.09;10
+156698/280892;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;44.42;61.1;16.68;27.3;25
+156698/280893;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;44.42;61.1;16.68;27.3;25
+156699/280892;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;177.66;195.6;17.94;9.17;10
+156699/280893;Vánoèní organza s potiskem - hvìzda, šíøe 36 cm;177.66;195.6;17.94;9.17;10
 156579/280691;Pletací pøíze Hit s nopky 50 g;36.48;0.0;-36.48;0;0
 156579/280692;Pletací pøíze Hit s nopky 50 g;32.83;40.1;7.27;18.13;20
 156579/280693;Pletací pøíze Hit s nopky 50 g;36.48;0.0;-36.48;0;0
@@ -57564,16 +57564,16 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 157620/282295;Deka plyšová, listy 150x200 cm;821.22;903.4;82.18;9.1;10
 157620/282296;Deka plyšová, listy 150x200 cm;821.22;903.4;82.18;9.1;10
 157620/282297;Deka plyšová, listy 150x200 cm;821.22;903.4;82.18;9.1;10
-157621/282272;Deka mikroplyš klasy obilí 150x200 cm;295.47;406.3;110.83;27.28;25
-157621/282273;Deka mikroplyš klasy obilí 150x200 cm;295.47;406.3;110.83;27.28;25
-157621/282274;Deka mikroplyš klasy obilí 150x200 cm;295.47;406.3;110.83;27.28;25
-157621/282275;Deka mikroplyš klasy obilí 150x200 cm;295.47;406.3;110.83;27.28;25
-157621/282276;Deka mikroplyš klasy obilí 150x200 cm;295.47;406.3;110.83;27.28;25
-157622/282272;Deka mikroplyš klasy obilí 150x200 cm;590.94;650.0;59.06;9.09;10
-157622/282273;Deka mikroplyš klasy obilí 150x200 cm;590.94;650.0;59.06;9.09;10
-157622/282274;Deka mikroplyš klasy obilí 150x200 cm;590.94;650.0;59.06;9.09;10
-157622/282275;Deka mikroplyš klasy obilí 150x200 cm;590.94;650.0;59.06;9.09;10
-157622/282276;Deka mikroplyš klasy obilí 150x200 cm;590.94;650.0;59.06;9.09;10
+157621/282272;Deka mikroplyš klasy obilí 150x200 cm;278.09;382.4;104.31;27.28;25
+157621/282273;Deka mikroplyš klasy obilí 150x200 cm;278.09;382.4;104.31;27.28;25
+157621/282274;Deka mikroplyš klasy obilí 150x200 cm;278.09;382.4;104.31;27.28;25
+157621/282275;Deka mikroplyš klasy obilí 150x200 cm;278.09;382.4;104.31;27.28;25
+157621/282276;Deka mikroplyš klasy obilí 150x200 cm;278.09;382.4;104.31;27.28;25
+157622/282272;Deka mikroplyš klasy obilí 150x200 cm;556.18;611.8;55.62;9.09;10
+157622/282273;Deka mikroplyš klasy obilí 150x200 cm;556.18;611.8;55.62;9.09;10
+157622/282274;Deka mikroplyš klasy obilí 150x200 cm;556.18;611.8;55.62;9.09;10
+157622/282275;Deka mikroplyš klasy obilí 150x200 cm;556.18;611.8;55.62;9.09;10
+157622/282276;Deka mikroplyš klasy obilí 150x200 cm;556.18;611.8;55.62;9.09;10
 157625/282172;Deka beránek motıl 150x200 cm;366.8;448.3;81.5;18.18;20
 157625/282173;Deka beránek motıl 150x200 cm;366.8;448.3;81.5;18.18;20
 157625/282174;Deka beránek motıl 150x200 cm;366.8;448.3;81.5;18.18;20
@@ -59606,9 +59606,9 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 108588/118289;Bro váka 30x70 mm na spínacím špendlíku;271.0;298.1;27.1;9.09;10
 18250/118288;Bro váka 30x70 mm na spínacím špendlíku;13.55;32.7;19.15;58.56;60
 18250/118289;Bro váka 30x70 mm na spínacím špendlíku;13.55;32.7;19.15;58.56;60
-150353/128453;Náušnicová zaráka 3x4 mm;39.0;61.0;22.0;36.07;35
-37522/128453;Náušnicová zaráka 3x4 mm;6.5;15.7;9.2;58.6;60
-37523/128453;Náušnicová zaráka 3x4 mm;260.0;285.6;25.6;8.96;10
+150353/128453;Náušnicová zaráka 3x4 mm;36.6;57.4;20.8;36.24;35
+37522/128453;Náušnicová zaráka 3x4 mm;6.1;14.7;8.6;58.5;60
+37523/128453;Náušnicová zaráka 3x4 mm;244.0;268.6;24.6;9.16;10
 109231/100740;Sklenìnı pøívìsek srdce 21x21 mm;143.7;175.7;32.0;18.21;20
 109231/100741;Sklenìnı pøívìsek srdce 21x21 mm;131.8;161.1;29.3;18.19;20
 109231/100742;Sklenìnı pøívìsek srdce 21x21 mm;150.9;184.5;33.6;18.21;20
@@ -60008,13 +60008,13 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 139802/238142;Døevìné korálky oliva 5x8 mm;265.0;290.4;25.4;8.75;10
 119022/119270;Plastové voskové korálky / perly Glance Metalic O4 mm;82.0;128.3;46.3;36.09;35
 119022/119274;Plastové voskové korálky / perly Glance Metalic O4 mm;87.0;136.7;49.7;36.36;35
-119022/170076;Plastové voskové korálky / perly Glance Metalic O4 mm;82.0;128.3;46.3;36.09;35
+119022/170076;Plastové voskové korálky / perly Glance Metalic O4 mm;77.0;121.0;44.0;36.36;35
 119940/119270;Plastové voskové korálky / perly Glance Metalic O4 mm;410.0;453.8;43.8;9.65;10
 119940/119274;Plastové voskové korálky / perly Glance Metalic O4 mm;435.0;478.0;43.0;9.0;10
-119940/170076;Plastové voskové korálky / perly Glance Metalic O4 mm;410.0;453.8;43.8;9.65;10
+119940/170076;Plastové voskové korálky / perly Glance Metalic O4 mm;385.0;423.5;38.5;9.09;10
 20598/119270;Plastové voskové korálky / perly Glance Metalic O4 mm;8.2;19.8;11.6;58.59;60
 20598/119274;Plastové voskové korálky / perly Glance Metalic O4 mm;8.7;21.1;12.4;58.77;60
-20598/170076;Plastové voskové korálky / perly Glance Metalic O4 mm;8.2;19.8;11.6;58.59;60
+20598/170076;Plastové voskové korálky / perly Glance Metalic O4 mm;7.7;18.5;10.8;58.38;60
 107509/152057;Perleové zlomky na silonu;246.0;0.0;-246.0;0;0
 126610/152057;Perleové zlomky na silonu;570.0;0.0;-570.0;0;0
 158789/152057;Perleové zlomky na silonu;283.75;352.7;68.95;19.55;20
@@ -62624,8 +62624,8 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 163053/290545;Bavlnìné ponoky do tenisek;326.76;395.7;68.94;17.42;15
 155711/278835;Bavlnìné ponoky do tenisek Emi Ross unisex;87.12;104.5;17.38;16.63;15
 155711/278836;Bavlnìné ponoky do tenisek Emi Ross unisex;78.42;104.5;26.08;24.96;25
-155711/278837;Bavlnìné ponoky do tenisek Emi Ross unisex;35.28;43.1;7.82;18.14;20
-155711/278838;Bavlnìné ponoky do tenisek Emi Ross unisex;35.28;43.1;7.82;18.14;20
+155711/278837;Bavlnìné ponoky do tenisek Emi Ross unisex;35.28;38.8;3.52;9.07;10
+155711/278838;Bavlnìné ponoky do tenisek Emi Ross unisex;35.28;38.8;3.52;9.07;10
 155712/278835;Bavlnìné ponoky do tenisek Emi Ross unisex;156.0;0.0;-156.0;0;0
 155712/278836;Bavlnìné ponoky do tenisek Emi Ross unisex;156.84;189.9;33.06;17.41;15
 155712/278837;Bavlnìné ponoky do tenisek Emi Ross unisex;70.56;77.6;7.04;9.07;10
@@ -62779,29 +62779,29 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 107425/264065;Ozdoba do vlasù s listy a korálky dlouhá;531.06;650.3;119.24;18.34;20
 90191/264065;Ozdoba do vlasù s listy a korálky dlouhá;177.02;299.0;121.98;40.8;40
 108616/205134;Døevìná bro liška, pes, lenochod, mıval, jednoroec;68.28;75.1;6.82;9.08;10
-108616/205135;Døevìná bro liška, pes, lenochod, mıval, jednoroec;74.46;82.0;7.54;9.2;10
+108616/205135;Døevìná bro liška, pes, lenochod, mıval, jednoroec;69.54;76.5;6.96;9.1;10
 108616/211989;Døevìná bro liška, pes, lenochod, mıval, jednoroec;62.1;68.3;6.2;9.08;10
 108616/225216;Døevìná bro liška, pes, lenochod, mıval, jednoroec;74.46;82.0;7.54;9.2;10
-108616/267358;Døevìná bro liška, pes, lenochod, mıval, jednoroec;74.46;82.0;7.54;9.2;10
-108616/267359;Døevìná bro liška, pes, lenochod, mıval, jednoroec;74.46;82.0;7.54;9.2;10
-108616/267360;Døevìná bro liška, pes, lenochod, mıval, jednoroec;74.46;82.0;7.54;9.2;10
-108616/267361;Døevìná bro liška, pes, lenochod, mıval, jednoroec;74.46;82.0;7.54;9.2;10
+108616/267358;Døevìná bro liška, pes, lenochod, mıval, jednoroec;69.54;76.5;6.96;9.1;10
+108616/267359;Døevìná bro liška, pes, lenochod, mıval, jednoroec;69.54;76.5;6.96;9.1;10
+108616/267360;Døevìná bro liška, pes, lenochod, mıval, jednoroec;69.54;76.5;6.96;9.1;10
+108616/267361;Døevìná bro liška, pes, lenochod, mıval, jednoroec;69.54;76.5;6.96;9.1;10
 91051/205134;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.31;29.7;17.39;58.55;60
-91051/205135;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.41;26.2;13.79;52.63;55
+91051/205135;Døevìná bro liška, pes, lenochod, mıval, jednoroec;11.59;24.5;12.91;52.69;55
 91051/211989;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.31;29.7;17.39;58.55;60
 91051/225216;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.41;26.2;13.79;52.63;55
-91051/267358;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.41;26.2;13.79;52.63;55
-91051/267359;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.41;26.2;13.79;52.63;55
-91051/267360;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.41;26.2;13.79;52.63;55
-91051/267361;Døevìná bro liška, pes, lenochod, mıval, jednoroec;12.41;26.2;13.79;52.63;55
+91051/267358;Døevìná bro liška, pes, lenochod, mıval, jednoroec;11.59;24.5;12.91;52.69;55
+91051/267359;Døevìná bro liška, pes, lenochod, mıval, jednoroec;11.59;24.5;12.91;52.69;55
+91051/267360;Døevìná bro liška, pes, lenochod, mıval, jednoroec;11.59;24.5;12.91;52.69;55
+91051/267361;Døevìná bro liška, pes, lenochod, mıval, jednoroec;11.59;24.5;12.91;52.69;55
 99863/205134;Døevìná bro liška, pes, lenochod, mıval, jednoroec;31.05;37.9;6.85;18.07;20
-99863/205135;Døevìná bro liška, pes, lenochod, mıval, jednoroec;37.23;51.2;13.97;27.29;25
+99863/205135;Døevìná bro liška, pes, lenochod, mıval, jednoroec;34.77;47.8;13.03;27.26;25
 99863/211989;Døevìná bro liška, pes, lenochod, mıval, jednoroec;31.05;37.9;6.85;18.07;20
 99863/225216;Døevìná bro liška, pes, lenochod, mıval, jednoroec;37.23;51.2;13.97;27.29;25
-99863/267358;Døevìná bro liška, pes, lenochod, mıval, jednoroec;37.23;51.2;13.97;27.29;25
-99863/267359;Døevìná bro liška, pes, lenochod, mıval, jednoroec;37.23;51.2;13.97;27.29;25
-99863/267360;Døevìná bro liška, pes, lenochod, mıval, jednoroec;37.23;51.2;13.97;27.29;25
-99863/267361;Døevìná bro liška, pes, lenochod, mıval, jednoroec;37.23;51.2;13.97;27.29;25
+99863/267358;Døevìná bro liška, pes, lenochod, mıval, jednoroec;34.77;47.8;13.03;27.26;25
+99863/267359;Døevìná bro liška, pes, lenochod, mıval, jednoroec;34.77;47.8;13.03;27.26;25
+99863/267360;Døevìná bro liška, pes, lenochod, mıval, jednoroec;34.77;47.8;13.03;27.26;25
+99863/267361;Døevìná bro liška, pes, lenochod, mıval, jednoroec;34.77;47.8;13.03;27.26;25
 105458/206773;Bro / ozdoba rùe O10 cm;165.15;181.7;16.55;9.11;10
 105458/206775;Bro / ozdoba rùe O10 cm;165.15;181.7;16.55;9.11;10
 92062/206773;Bro / ozdoba rùe O10 cm;33.03;79.8;46.77;58.61;60
@@ -64637,7 +64637,7 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 154911/277517;Konfety - na párty, svatbu, oslavu;118.92;130.8;11.88;9.08;10
 154897/277486;Plastové korálky tranparentní s barevnım prùvlekem 6x12 mm ovál;9.4;22.5;13.1;58.22;60
 154898/277486;Plastové korálky tranparentní s barevnım prùvlekem 6x12 mm ovál;47.0;73.8;26.8;36.31;35
-154899/277486;Plastové korálky tranparentní s barevnım prùvlekem 6x12 mm ovál;235.0;254.1;19.1;7.52;10
+154899/277486;Plastové korálky tranparentní s barevnım prùvlekem 6x12 mm ovál;210.0;229.9;19.9;8.66;10
 154900/277493;Plastové korálky ploškované, tranparentní s barevnım prùvlekem O6 mm, 8 mm;11.8;28.6;16.8;58.74;60
 154900/277494;Plastové korálky ploškované, tranparentní s barevnım prùvlekem O6 mm, 8 mm;11.8;28.6;16.8;58.74;60
 154901/277493;Plastové korálky ploškované, tranparentní s barevnım prùvlekem O6 mm, 8 mm;59.0;93.2;34.2;36.7;35
@@ -65575,9 +65575,9 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 144593/293525;Ozdobnı špendlík / bro s broušenımi kamínky vèela;83.0;130.4;47.4;36.35;35
 144594/262266;Ozdobnı špendlík / bro s broušenımi kamínky vèela;166.0;182.6;16.6;9.09;10
 144594/293525;Ozdobnı špendlík / bro s broušenımi kamínky vèela;166.0;182.6;16.6;9.09;10
-144524/262213;Bro s perlou labu;33.03;79.8;46.77;58.61;60
-144525/262213;Bro s perlou labu;66.06;103.8;37.74;36.36;35
-144526/262213;Bro s perlou labu;132.12;145.4;13.28;9.13;10
+144524/262213;Bro s perlou labu;29.73;71.8;42.07;58.59;60
+144525/262213;Bro s perlou labu;59.46;93.4;33.94;36.34;35
+144526/262213;Bro s perlou labu;118.92;130.8;11.88;9.08;10
 144780/262410;Bro s perlou;41.5;100.2;58.7;58.58;60
 144780/262412;Bro s perlou;41.5;100.2;58.7;58.58;60
 144781/262410;Bro s perlou;124.5;195.7;71.2;36.38;35
@@ -66937,12 +66937,12 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 153797/276187;Pøívìsek / mezidíl k vırobì náramkù z nerezové oceli 8x44 mm;16.94;40.9;23.96;58.58;60
 153798/276187;Pøívìsek / mezidíl k vırobì náramkù z nerezové oceli 8x44 mm;50.82;79.9;29.08;36.4;35
 153799/276187;Pøívìsek / mezidíl k vırobì náramkù z nerezové oceli 8x44 mm;169.4;186.3;16.9;9.07;10
-153875/276194;Hadí øetízek z nerezové oceli;32.48;78.4;45.92;58.57;60
-153875/276202;Hadí øetízek z nerezové oceli;32.48;78.4;45.92;58.57;60
-153876/276194;Hadí øetízek z nerezové oceli;129.92;204.2;74.28;36.38;35
-153876/276202;Hadí øetízek z nerezové oceli;129.92;204.2;74.28;36.38;35
-153877/276194;Hadí øetízek z nerezové oceli;389.76;428.8;39.04;9.1;10
-153877/276202;Hadí øetízek z nerezové oceli;389.76;428.8;39.04;9.1;10
+153875/276194;Hadí øetízek z nerezové oceli;29.98;72.4;42.42;58.59;60
+153875/276202;Hadí øetízek z nerezové oceli;29.98;72.4;42.42;58.59;60
+153876/276194;Hadí øetízek z nerezové oceli;119.92;188.5;68.58;36.38;35
+153876/276202;Hadí øetízek z nerezové oceli;119.92;188.5;68.58;36.38;35
+153877/276194;Hadí øetízek z nerezové oceli;359.76;395.8;36.04;9.11;10
+153877/276202;Hadí øetízek z nerezové oceli;359.76;395.8;36.04;9.11;10
 153807/276212;Rozevírací pøívìsek / medailonek z nerezové oceli kniha, obálka;130.68;196.0;65.32;33.33;35
 153807/276213;Rozevírací pøívìsek / medailonek z nerezové oceli kniha, obálka;130.68;196.0;65.32;33.33;35
 153808/276212;Rozevírací pøívìsek / medailonek z nerezové oceli kniha, obálka;261.36;320.2;58.84;18.38;20
@@ -67432,22 +67432,22 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 94960/277768;Závìsová látka blackout;1295.9;1569.5;273.6;17.43;15
 85991/198436;Imitace semišové kùe elastická;123.49;150.9;27.41;18.16;20
 85991/198437;Imitace semišové kùe elastická;205.0;0.0;-205.0;0;0
-85991/198439;Imitace semišové kùe elastická;148.19;203.8;55.61;27.29;25
+85991/198439;Imitace semišové kùe elastická;139.96;192.4;52.44;27.26;25
 85991/203167;Imitace semišové kùe elastická;133.78;163.5;29.72;18.18;20
 85991/203169;Imitace semišové kùe elastická;133.78;163.5;29.72;18.18;20
 85991/203170;Imitace semišové kùe elastická;144.07;176.1;32.03;18.19;20
 85991/237757;Imitace semišové kùe elastická;144.07;176.1;32.03;18.19;20
 85991/240952;Imitace semišové kùe elastická;136.07;213.8;77.73;36.36;35
 85991/240953;Imitace semišové kùe elastická;154.37;188.7;34.33;18.19;20
-85991/266537;Imitace semišové kùe elastická;148.19;203.8;55.61;27.29;25
+85991/266537;Imitace semišové kùe elastická;139.96;192.4;52.44;27.26;25
 94919/198436;Imitace semišové kùe elastická;1234.9;1358.5;123.6;9.1;10
 94919/198437;Imitace semišové kùe elastická;1640.0;0.0;-1640.0;0;0
-94919/198439;Imitace semišové kùe elastická;1481.9;1630.1;148.2;9.09;10
+94919/198439;Imitace semišové kùe elastická;1399.6;1539.6;140.0;9.09;10
 94919/203167;Imitace semišové kùe elastická;1440.7;1584.9;144.2;9.1;10
 94919/203169;Imitace semišové kùe elastická;1360.7;1496.8;136.1;9.09;10
 94919/237757;Imitace semišové kùe elastická;1543.7;1698.0;154.3;9.09;10
 94919/240952;Imitace semišové kùe elastická;1360.7;1496.8;136.1;9.09;10
-94919/266537;Imitace semišové kùe elastická;1481.9;1630.1;148.2;9.09;10
+94919/266537;Imitace semišové kùe elastická;1399.6;1539.6;140.0;9.09;10
 89794/202524;Protiskluzová metrá s PU zátìrem k našití;96.92;118.5;21.58;18.21;20
 89794/202525;Protiskluzová metrá s PU zátìrem k našití;107.0;0.0;-107.0;0;0
 94864/202524;Protiskluzová metrá s PU zátìrem k našití;969.2;1066.1;96.9;9.09;10
@@ -68283,12 +68283,12 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 154234/276652;Deštník vystøelovací unisex;505.65;628.5;122.85;19.55;20
 154225/276942;Dìtskı prùhlednı deštník duha;144.23;198.3;54.07;27.27;25
 154225/276943;Dìtskı prùhlednı deštník duha;144.23;198.3;54.07;27.27;25
-154225/276944;Dìtskı prùhlednı deštník duha;146.03;178.5;32.47;18.19;20
-154225/276945;Dìtskı prùhlednı deštník duha;146.03;178.5;32.47;18.19;20
+154225/276944;Dìtskı prùhlednı deštník duha;137.92;168.6;30.68;18.2;20
+154225/276945;Dìtskı prùhlednı deštník duha;137.92;168.6;30.68;18.2;20
 154226/276942;Dìtskı prùhlednı deštník duha;576.92;634.6;57.68;9.09;10
 154226/276943;Dìtskı prùhlednı deštník duha;576.92;634.6;57.68;9.09;10
-154226/276944;Dìtskı prùhlednı deštník duha;584.12;642.6;58.48;9.1;10
-154226/276945;Dìtskı prùhlednı deštník duha;584.12;642.6;58.48;9.1;10
+154226/276944;Dìtskı prùhlednı deštník duha;551.68;606.8;55.12;9.08;10
+154226/276945;Dìtskı prùhlednı deštník duha;551.68;606.8;55.12;9.08;10
 154228/277023;Dìtskı prùhlednı vystøelovací deštník jahoda;126.2;216.4;90.2;41.68;40
 154228/277025;Dìtskı prùhlednı vystøelovací deštník jahoda;126.2;216.4;90.2;41.68;40
 154229/277023;Dìtskı prùhlednı vystøelovací deštník jahoda;378.6;470.6;92.0;19.55;20
@@ -76004,7 +76004,7 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 149109/268426;Rolnièka dınì halloween O24 mm;5.88;11.0;5.12;46.55;45
 149109/268427;Rolnièka dınì halloween O24 mm;6.54;12.3;5.76;46.83;45
 149109/268428;Rolnièka dınì halloween O24 mm;5.88;11.0;5.12;46.55;45
-149109/279826;Rolnièka dınì halloween O24 mm;8.88;18.8;9.92;52.77;55
+149109/279826;Rolnièka dınì halloween O24 mm;8.36;17.7;9.34;52.77;55
 149110/268425;Rolnièka dınì halloween O24 mm;29.4;35.9;6.5;18.11;20
 149110/268426;Rolnièka dınì halloween O24 mm;29.4;35.9;6.5;18.11;20
 149110/268427;Rolnièka dınì halloween O24 mm;29.4;35.9;6.5;18.11;20
@@ -76015,10 +76015,10 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 149111/268427;Rolnièka dınì halloween O24 mm;147.0;161.5;14.5;8.98;10
 149111/268428;Rolnièka dınì halloween O24 mm;163.5;179.7;16.2;9.02;10
 149111/279826;Rolnièka dınì halloween O24 mm;206.0;226.3;20.3;8.97;10
-149119/268425;Rolnièka dınì halloween O24 mm;1776.0;1955.4;179.4;9.17;10
+149119/268425;Rolnièka dınì halloween O24 mm;1672.0;1839.2;167.2;9.09;10
 149119/268426;Rolnièka dınì halloween O24 mm;1176.0;1292.3;116.3;9.0;10
-149119/268427;Rolnièka dınì halloween O24 mm;1776.0;1955.4;179.4;9.17;10
-149119/268428;Rolnièka dınì halloween O24 mm;1776.0;1955.4;179.4;9.17;10
+149119/268427;Rolnièka dınì halloween O24 mm;1672.0;1839.2;167.2;9.09;10
+149119/268428;Rolnièka dınì halloween O24 mm;1672.0;1839.2;167.2;9.09;10
 149112/268152;Rolnièky stromeèek, hvìzda;45.95;86.3;40.35;46.76;45
 149112/268153;Rolnièky stromeèek, hvìzda;45.95;86.3;40.35;46.76;45
 149112/268154;Rolnièky stromeèek, hvìzda;45.95;86.3;40.35;46.76;45
@@ -76061,15 +76061,15 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 149319/268431;Umìlı tulipán na drátku, vintage styl;96.12;105.9;9.78;9.24;10
 149319/268432;Umìlı tulipán na drátku, vintage styl;96.12;105.9;9.78;9.24;10
 149319/268433;Umìlı tulipán na drátku, vintage styl;96.12;105.9;9.78;9.24;10
-149309/268461;Umìlá rùe na drátku;17.76;43.0;25.24;58.7;60
+149309/268461;Umìlá rùe na drátku;18.3;38.6;20.3;52.59;55
 149309/268462;Umìlá rùe na drátku;17.76;43.0;25.24;58.7;60
-149309/268463;Umìlá rùe na drátku;17.76;43.0;25.24;58.7;60
-149310/268461;Umìlá rùe na drátku;53.28;83.9;30.62;36.5;35
+149309/268463;Umìlá rùe na drátku;18.3;38.6;20.3;52.59;55
+149310/268461;Umìlá rùe na drátku;54.9;75.6;20.7;27.38;25
 149310/268462;Umìlá rùe na drátku;53.28;83.9;30.62;36.5;35
-149310/268463;Umìlá rùe na drátku;53.28;83.9;30.62;36.5;35
-149311/268461;Umìlá rùe na drátku;106.56;117.6;11.04;9.39;10
+149310/268463;Umìlá rùe na drátku;54.9;75.6;20.7;27.38;25
+149311/268461;Umìlá rùe na drátku;109.8;120.7;10.9;9.03;10
 149311/268462;Umìlá rùe na drátku;106.56;117.6;11.04;9.39;10
-149311/268463;Umìlá rùe na drátku;106.56;117.6;11.04;9.39;10
+149311/268463;Umìlá rùe na drátku;109.8;120.7;10.9;9.03;10
 149313/268756;Umìlı kvìt na drátku;12.96;24.3;11.34;46.67;45
 149313/268757;Umìlı kvìt na drátku;12.96;24.3;11.34;46.67;45
 149313/268758;Umìlı kvìt na drátku;12.96;24.3;11.34;46.67;45
@@ -76079,15 +76079,15 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 149315/268756;Umìlı kvìt na drátku;77.76;85.4;7.64;8.95;10
 149315/268757;Umìlı kvìt na drátku;77.76;85.4;7.64;8.95;10
 149315/268758;Umìlı kvìt na drátku;77.76;85.4;7.64;8.95;10
-149305/268515;Umìlá rùe na drátku;8.22;15.4;7.18;46.62;45
-149305/268516;Umìlá rùe na drátku;8.22;15.4;7.18;46.62;45
-149305/268517;Umìlá rùe na drátku;8.22;15.4;7.18;46.62;45
-149306/268515;Umìlá rùe na drátku;24.66;30.1;5.44;18.07;20
-149306/268516;Umìlá rùe na drátku;24.66;30.1;5.44;18.07;20
-149306/268517;Umìlá rùe na drátku;24.66;30.1;5.44;18.07;20
-149307/268515;Umìlá rùe na drátku;49.32;54.0;4.68;8.67;10
-149307/268516;Umìlá rùe na drátku;49.32;54.0;4.68;8.67;10
-149307/268517;Umìlá rùe na drátku;49.32;54.0;4.68;8.67;10
+149305/268515;Umìlá rùe na drátku;13.26;25.0;11.74;46.96;45
+149305/268516;Umìlá rùe na drátku;13.26;25.0;11.74;46.96;45
+149305/268517;Umìlá rùe na drátku;13.26;25.0;11.74;46.96;45
+149306/268515;Umìlá rùe na drátku;39.78;48.8;9.02;18.48;20
+149306/268516;Umìlá rùe na drátku;39.78;48.8;9.02;18.48;20
+149306/268517;Umìlá rùe na drátku;39.78;48.8;9.02;18.48;20
+149307/268515;Umìlá rùe na drátku;79.56;87.6;8.04;9.18;10
+149307/268516;Umìlá rùe na drátku;79.56;87.6;8.04;9.18;10
+149307/268517;Umìlá rùe na drátku;79.56;87.6;8.04;9.18;10
 149449/268610;LED svítící stromeèek na baterky;22.02;53.2;31.18;58.61;60
 149450/268610;LED svítící stromeèek na baterky;110.1;173.0;62.9;36.36;35
 149451/268610;LED svítící stromeèek na baterky;264.24;290.7;26.46;9.1;10
@@ -82019,10 +82019,10 @@ YB005-01-1628;Bavlnìná šòùra O5 mm;1.7;0.0;-1.7;0;0
 159319/284923;Vánoèní mašle flitrová XL 26x26 cm;90.02;135.0;44.98;33.32;35
 159320/284923;Vánoèní mašle flitrová XL 26x26 cm;180.04;220.6;40.56;18.39;20
 112479/220782;Volánek tøívrstvı šíøe 70 mm;18.3;0.0;-18.3;0;0
-112479/220783;Volánek tøívrstvı šíøe 70 mm;18.3;25.2;6.9;27.38;25
+112479/220783;Volánek tøívrstvı šíøe 70 mm;18.3;27.4;9.1;33.21;35
 112479/220784;Volánek tøívrstvı šíøe 70 mm;18.3;0.0;-18.3;0;0
 112480/220782;Volánek tøívrstvı šíøe 70 mm;164.7;0.0;-164.7;0;0
-112480/220783;Volánek tøívrstvı šíøe 70 mm;164.7;181.1;16.4;9.06;10
+112480/220783;Volánek tøívrstvı šíøe 70 mm;164.7;201.7;37.0;18.34;20
 112480/220784;Volánek tøívrstvı šíøe 70 mm;164.7;0.0;-164.7;0;0
 110198/162718;Umìlé šípky v ledu, na drátku;71.2;0.0;-71.2;0;0
 61299/162718;Umìlé šípky v ledu, na drátku;17.8;0.0;-17.8;0;0
@@ -87165,9 +87165,9 @@ LOOPY4830;Polyesterová pøíze YarnMellow Loopy barva 4830 modrá nevy doprodej 1 k
 108123/130467;Náušnice z nerezové oceli s broušenım kamínkem;127.2;139.9;12.7;9.08;10
 35908/130467;Náušnice z nerezové oceli s broušenım kamínkem;63.6;107.5;43.9;40.84;40
 96338/130467;Náušnice z nerezové oceli s broušenım kamínkem;171.72;188.9;17.18;9.09;10
-107385/190212;Hadí øetízek z nerezové oceli;125.28;153.2;27.92;18.22;20
-128028/190212;Hadí øetízek z nerezové oceli;501.12;551.3;50.18;9.1;10
-79061/190212;Hadí øetízek z nerezové oceli;41.76;78.4;36.64;46.73;45
+107385/190212;Hadí øetízek z nerezové oceli;115.65;141.4;25.75;18.21;20
+128028/190212;Hadí øetízek z nerezové oceli;462.6;508.9;46.3;9.1;10
+79061/190212;Hadí øetízek z nerezové oceli;38.55;72.4;33.85;46.75;45
 145605/263417;Karnevalovı kostım - motıl;192.39;265.0;72.61;27.4;25
 145606/263417;Karnevalovı kostım - motıl;404.01;556.5;152.49;27.4;25
 143430/260730;Jehelníèek textilní jeek;92.57;116.8;24.23;20.74;20
@@ -91334,14 +91334,14 @@ LOOPY4830;Polyesterová pøíze YarnMellow Loopy barva 4830 modrá nevy doprodej 1 k
 160571/286968;Skøipec do vlasù;163.38;179.7;16.32;9.08;10
 160571/286969;Skøipec do vlasù;163.38;179.7;16.32;9.08;10
 160571/286970;Skøipec do vlasù;163.38;179.7;16.32;9.08;10
-160698/287410;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
-160698/287411;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
-160698/287412;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
-160698/287413;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
-160699/287410;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;250.72;311.6;60.88;19.54;20
-160699/287411;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;250.72;311.6;60.88;19.54;20
-160699/287412;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;250.72;311.6;60.88;19.54;20
-160699/287413;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;250.72;311.6;60.88;19.54;20
+160698/287410;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;71.63;107.5;35.87;33.37;35
+160698/287411;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;71.63;107.5;35.87;33.37;35
+160698/287412;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;71.63;107.5;35.87;33.37;35
+160698/287413;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;71.63;107.5;35.87;33.37;35
+160699/287410;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;286.52;351.0;64.48;18.37;20
+160699/287411;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;286.52;351.0;64.48;18.37;20
+160699/287412;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;286.52;351.0;64.48;18.37;20
+160699/287413;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;286.52;351.0;64.48;18.37;20
 160695/287280;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
 160695/287281;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
 160695/287282;Pøívìsek na mobil ze sklenìnıch korálkù s plastovou vlokou;62.68;107.5;44.82;41.69;40
@@ -93012,27 +93012,27 @@ LOOPY4830;Polyesterová pøíze YarnMellow Loopy barva 4830 modrá nevy doprodej 1 k
 160921/287625;Šle maskáèové šíøe 4 cm délka 120 cm;604.41;732.0;127.59;17.43;15
 160921/287626;Šle maskáèové šíøe 4 cm délka 120 cm;604.41;732.0;127.59;17.43;15
 160921/287628;Šle maskáèové šíøe 4 cm délka 120 cm;604.41;732.0;127.59;17.43;15
-161138/288020;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161138/288021;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161138/288022;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161138/288023;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161138/288024;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161138/288025;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161138/288026;Dìtská sada šle a motılek;61.83;149.3;87.47;58.59;60
-161139/288020;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161139/288021;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161139/288022;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161139/288023;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161139/288024;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161139/288025;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161139/288026;Dìtská sada šle a motılek;185.49;291.5;106.01;36.37;35
-161140/288020;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
-161140/288021;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
-161140/288022;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
-161140/288023;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
-161140/288024;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
-161140/288025;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
-161140/288026;Dìtská sada šle a motılek;432.81;476.1;43.29;9.09;10
+161138/288020;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161138/288021;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161138/288022;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161138/288023;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161138/288024;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161138/288025;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161138/288026;Dìtská sada šle a motılek;70.66;149.3;78.64;52.67;55
+161139/288020;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161139/288021;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161139/288022;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161139/288023;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161139/288024;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161139/288025;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161139/288026;Dìtská sada šle a motılek;211.98;291.5;79.52;27.28;25
+161140/288020;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
+161140/288021;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
+161140/288022;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
+161140/288023;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
+161140/288024;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
+161140/288025;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
+161140/288026;Dìtská sada šle a motılek;494.62;544.1;49.48;9.09;10
 161135/288071;Dìtské šle s medvídkem;58.44;141.1;82.66;58.58;60
 161135/288072;Dìtské šle s medvídkem;58.44;141.1;82.66;58.58;60
 161135/288073;Dìtské šle s medvídkem;58.44;141.1;82.66;58.58;60
